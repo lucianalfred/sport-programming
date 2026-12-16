@@ -1,0 +1,97 @@
+filters:
+  and:
+    - type == "problem"
+    - '!file.inFolder("15 - Templates")'
+views:
+  - type: table
+    name: All Problems
+    order:
+      - file.name
+      - platform
+      - rating
+      - difficulty_level
+      - primary_topic
+      - status
+      - review_date
+    groupBy:
+      property: status
+      direction: ASC
+  - type: table
+    name: Diagnostic
+    filters:
+      and:
+        - collection == "Diagnostic"
+    order:
+      - file.name
+      - diagnostic_block
+      - difficulty_level
+      - status
+      - time_spent_min
+      - attempts
+    groupBy:
+      property: diagnostic_block
+      direction: ASC
+  - type: table
+    name: By Topic
+    order:
+      - file.name
+      - difficulty_level
+      - rating
+      - status
+    groupBy:
+      property: primary_topic
+      direction: ASC
+  - type: table
+    name: By Platform
+    order:
+      - file.name
+      - contest_name
+      - rating
+      - status
+    groupBy:
+      property: platform
+      direction: ASC
+  - type: table
+    name: Solved Independently
+    filters:
+      or:
+        - status == "Solved Independently"
+        - status == "Mastered"
+    order:
+      - file.name
+      - difficulty_level
+      - primary_topic
+      - date_solved
+  - type: table
+    name: Needs Review
+    filters:
+      or:
+        - status == "Solved with Hint"
+        - status == "Solved After Editorial"
+        - status == "Needs Re-solving"
+    order:
+      - file.name
+      - status
+      - review_date
+      - primary_topic
+  - type: table
+    name: Upsolving Queue
+    filters:
+      and:
+        - upsolving_required == true
+    order:
+      - file.name
+      - contest_name
+      - primary_topic
+      - status
+  - type: table
+    name: Unsolved
+    filters:
+      or:
+        - status == "Not Started"
+        - status == "Attempting"
+    order:
+      - file.name
+      - difficulty_level
+      - primary_topic
+      - collection
