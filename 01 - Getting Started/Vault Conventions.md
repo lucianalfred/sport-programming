@@ -41,7 +41,8 @@ Caracteres proibidos em nomes de arquivo (Windows/Obsidian): `\ / : * ? " < > | 
 |---|---|---|
 | `dashboard` | `00 - Dashboard/` | — |
 | `guide` | `01 - Getting Started/` | — |
-| `curriculum-month` | `02 - Curriculum/Qx/` | [[Monthly Module]] *(Fase 2)* |
+| `curriculum-month` | `02 - Curriculum/Qx/` | [[Monthly Module]] |
+| `curriculum-quarter` | `02 - Curriculum/Qx/Qx Overview` | — |
 | `topic-study` | `05`, `06`, `07`, `08` | [[Topic Study]] |
 | `topic-training` | `02 - Curriculum/` ou junto ao mês | [[Topic-Based Training]] |
 | `algorithm` | `05 - Algorithms/`, `06 - Data Structures/` | [[Algorithm Documentation]] |

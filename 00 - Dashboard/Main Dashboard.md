@@ -10,8 +10,9 @@ cf_handle:
 cf_rating:
 ac_handle:
 ac_rating:
-next_training: "Fazer B0 + B1 da Diagnostic Assessment"
-tags: [academy/dashboard]
+next_training: Fazer B0 + B1 da Diagnostic Assessment
+tags:
+  - academy/dashboard
 ---
 
 # 🏠 Main Dashboard

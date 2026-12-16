@@ -10,7 +10,7 @@ updated: 2026-12-16
 
 Ver também: [[Academy Guide]] · [[Learning Methodology]] · [[Diagnostic Assessment]] · [[Learning Dashboard]]
 
-As notas detalhadas de cada mês (objetivos, subtópicos, problemas verificados, virtual contests, assessment) serão criadas na **Fase 2** em `02 - Curriculum/`. Esta nota é o mapa geral.
+As notas detalhadas de cada mês (objetivos, subtópicos, problemas verificados, virtual contests, contests abertos, assessment) estão em `02 - Curriculum/` → comece pelo [[Curriculum Overview]]. Esta nota é o mapa geral.
 
 ---
 
@@ -125,7 +125,7 @@ Algorithmic Understanding 25% · Independent Problem Solving 25% · Implementati
 | Fase | Conteúdo | Status |
 |---|---|---|
 | 1 | Estrutura, dashboards base, guia, roadmap, diagnóstico, templates | ✅ 2026-12-16 |
-| 2 | 12 módulos mensais completos | ⏳ |
+| 2 | 12 módulos mensais completos + overviews Q1–Q4 + contests abertos (dez/2026–jan/2027) | ✅ 2026-12-16 |
 | 3 | Base de conhecimento (algoritmos, DS, C++, matemática) | ⏳ |
 | 4 | 24 challenges + database de problemas + coleções por tópico | ⏳ |
 | 5 | Sistema de contests (calendário, descoberta, histórico, upsolving) | ⏳ |

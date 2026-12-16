@@ -5,6 +5,9 @@ filters:
 views:
   - type: table
     name: All Problems
+    groupBy:
+      property: status
+      direction: ASC
     order:
       - file.name
       - platform
@@ -13,14 +16,14 @@ views:
       - primary_topic
       - status
       - review_date
-    groupBy:
-      property: status
-      direction: ASC
   - type: table
     name: Diagnostic
     filters:
       and:
         - collection == "Diagnostic"
+    groupBy:
+      property: diagnostic_block
+      direction: ASC
     order:
       - file.name
       - diagnostic_block
@@ -28,29 +31,26 @@ views:
       - status
       - time_spent_min
       - attempts
-    groupBy:
-      property: diagnostic_block
-      direction: ASC
   - type: table
     name: By Topic
+    groupBy:
+      property: primary_topic
+      direction: ASC
     order:
       - file.name
       - difficulty_level
       - rating
       - status
-    groupBy:
-      property: primary_topic
-      direction: ASC
   - type: table
     name: By Platform
+    groupBy:
+      property: platform
+      direction: ASC
     order:
       - file.name
       - contest_name
       - rating
       - status
-    groupBy:
-      property: platform
-      direction: ASC
   - type: table
     name: Solved Independently
     filters:

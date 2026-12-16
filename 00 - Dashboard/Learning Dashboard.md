@@ -5,9 +5,9 @@ tags: [academy/dashboard]
 
 # 📚 Learning Dashboard
 
-> Blocos 🔌 dependem do **Dataview**. As notas de módulo (`type: curriculum-month`) e de treino por tópico (`type: topic-training`) são criadas a partir da **Fase 2**; até lá as tabelas aparecem vazias.
+> Blocos 🔌 dependem do **Dataview**. Os 12 módulos (`type: curriculum-month`) estão em `02 - Curriculum/` — índice: [[Curriculum Overview]]. Notas de treino por tópico (`type: topic-training`) você cria com o template [[Topic-Based Training]].
 
-**Navegação:** [[Main Dashboard]] · [[Annual Roadmap]] · [[Learning Methodology]]
+**Navegação:** [[Main Dashboard]] · [[Curriculum Overview]] · [[Annual Roadmap]] · [[Learning Methodology]]
 
 ## Progresso do currículo 🔌
 
